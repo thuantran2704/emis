@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 import { Helmet } from 'react-helmet';
 
-import consultationImage from '../pics/doctor-explaining-procedure-to-patient.jpg';
+import consultationImage from '../pics/consulting-team.jpg';
 import zhannaBefore from '../pics/real-cases/zhanna-before.jpg';
 import zhannaAfter from '../pics/real-cases/zhanna-after.jpg';
 import realCasesContent from '../Translations/realCasesContent';
@@ -118,7 +118,7 @@ export default function VeneerLanding() {
             </div>
           </div>
           <div className="rounded-2xl overflow-hidden shadow-sm border border-[#dbe4ec] bg-white">
-            <img src={consultationImage} alt={imageAlt('Doctor consulting patient about veneer plan', language)} className="w-full h-full object-cover" />
+            <img src={consultationImage} alt={imageAlt('Emis Dental patient support team at the clinic reception', language)} className="w-full h-full object-cover" />
           </div>
         </div>
       </section>

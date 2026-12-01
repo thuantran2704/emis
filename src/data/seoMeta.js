@@ -29,37 +29,28 @@ export const homeSeoMeta = {
 export const doctorsSeoMeta = {
   english: {
     title: 'Dental Care Team in District 3 | Emis Dental',
-    description: 'Explore dental care in English and Chinese at Emis Dental in District 3. Meet lead dentist Dr. Do Thai Long and read Dr. Tran Minh Tu’s clinical profile.',
+    description: 'Explore dental care in English and Chinese at Emis Dental in District 3. Meet lead dentist Dr. Do Thai Long and learn about the clinic’s approach to care.',
   },
   vietnamese: {
     title: 'Đội ngũ bác sĩ nha khoa tại Quận 3 | Emis Dental',
-    description: 'Tìm hiểu dịch vụ nha khoa tiếng Anh và tiếng Trung tại Emis Dental, Quận 3. Gặp BS.CKI Đỗ Thái Long, bác sĩ phụ trách chuyên môn, và xem hồ sơ BS.CKI Trần Minh Tú.',
+    description: 'Tìm hiểu dịch vụ nha khoa tiếng Anh và tiếng Trung tại Emis Dental, Quận 3. Gặp BS.CKI Đỗ Thái Long, bác sĩ phụ trách chuyên môn, và tìm hiểu phương pháp chăm sóc tại phòng khám.',
   },
   simplified: {
     title: '认识胡志明市第三区牙医 | Emis Dental',
-    description: '了解 Emis Dental 第三区的中文及英语牙科服务，认识专业医疗负责人杜泰龙医生，并阅读 Trần Minh Tú 医生的临床资料。',
+    description: '了解 Emis Dental 第三区的中文及英语牙科服务，认识专业医疗负责人杜泰龙医生，并了解诊所的诊疗理念。',
   },
   traditional: {
     title: '認識胡志明市第三郡牙醫 | Emis Dental',
-    description: '了解 Emis Dental 第三郡的中文及英語牙科服務，認識專業醫療負責人杜泰龍醫師，並閱讀 Trần Minh Tú 醫師的臨床資料。',
+    description: '了解 Emis Dental 第三郡的中文及英語牙科服務，認識專業醫療負責人杜泰龍醫師，並了解診所的診療理念。',
   },
   french: {
     title: 'Rencontrez nos dentistes dans le district 3 | Emis Dental',
-    description: 'Découvrez les soins dentaires en anglais et en chinois chez Emis Dental dans le district 3. Rencontrez le Dr Do Thai Long et lisez le profil clinique du Dr Tran Minh Tu.',
+    description: 'Découvrez les soins dentaires en anglais et en chinois chez Emis Dental dans le district 3. Rencontrez le Dr Do Thai Long et découvrez l’approche de soins de la clinique.',
   },
   korean: {
     title: '호찌민시 3군 의료진 소개 | Emis Dental',
-    description: '호찌민시 3군 Emis Dental의 영어·중국어 치과 상담을 알아보세요. 진료 책임 치과의사 도 타이 롱과 쩐 민 뚜 치과의사의 임상 프로필을 확인하세요.',
+    description: '호찌민시 3군 Emis Dental의 영어·중국어 치과 상담을 알아보세요. 진료 책임 치과의사 도 타이 롱과 클리닉의 진료 방식을 알아보세요.',
   },
-};
-
-export const drTuSeoMeta = {
-  english: { title: 'English-Language Dental Care | Dr. Tran Minh Tu | Emis Dental', description: 'Explore English-language dental care at Emis Dental and read Dr. Tran Minh Tu’s clinical profile, including his training in Vietnam, the USA and Hungary.' },
-  vietnamese: { title: 'Dịch vụ nha khoa tiếng Anh | BS.CKI Trần Minh Tú | Emis Dental', description: 'Tìm hiểu dịch vụ nha khoa tiếng Anh tại Emis Dental và hồ sơ chuyên môn của BS.CKI Trần Minh Tú, gồm quá trình học tập tại Việt Nam, Hoa Kỳ và Hungary.' },
-  simplified: { title: '英语牙科服务 | Trần Minh Tú 医生 | Emis Dental', description: '了解 Emis Dental 的英语牙科服务及 Trần Minh Tú 医生的临床资料，包括在越南、美国与匈牙利的学习经历。' },
-  traditional: { title: '英語牙科服務 | Trần Minh Tú 醫師 | Emis Dental', description: '了解 Emis Dental 的英語牙科服務及 Trần Minh Tú 醫師的臨床資料，包括在越南、美國與匈牙利的學習經歷。' },
-  french: { title: 'Soins dentaires en anglais | Dr Tran Minh Tu | Emis Dental', description: 'Découvrez les soins dentaires en anglais chez Emis Dental et le profil clinique du Dr Tran Minh Tu, formé au Vietnam, aux États-Unis et en Hongrie.' },
-  korean: { title: '영어 치과 진료 | 쩐 민 뚜 치과의사 | Emis Dental', description: 'Emis Dental의 영어 치과 진료와 쩐 민 뚜 치과의사의 임상 프로필을 확인하세요. 베트남, 미국, 헝가리에서 교육받았습니다.' },
 };
 
 export const contactSeoMeta = {

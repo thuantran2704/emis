@@ -1,6 +1,6 @@
 import React from "react";
 import aboutContent from "../Translations/aboutContent";
-import patient1 from "../pics/patient1.jpg";
+import patient1 from "../pics/consulting-team.jpg";
 import patient2 from "../pics/patient2.jpg";
 import seal from "../pics/sealer.jpg";
 import phongkham from "../pics/phong-kham.jpg";
@@ -60,7 +60,7 @@ const About = () => {
       <div className="my-12">
         <img
           src={patient1}
-          alt="Dentist consulting a patient during a dental visit"
+          alt="Emis Dental patient support team at the clinic reception"
           className="rounded-2xl shadow-lg mx-auto max-w-full h-auto transition-transform duration-300 hover:scale-[1.02]"
         />
         <h2 className="text-xl md:text-2xl font-semibold text-center mt-4 text-gray-600">

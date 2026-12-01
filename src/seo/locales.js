@@ -15,7 +15,7 @@ const contentRoutes = [
   '/solutions', '/full-mouth', '/faq', '/privacy', '/media-consent',
   '/medical-disclaimer', '/warranty', '/fixed-teeth', '/oral-surgery',
   '/restorative-dentistry', '/equipment', '/veneer', '/implant', '/crown',
-  '/dr-tu', '/dr-long', '/visitor-program', '/doctors',
+  '/dr-long', '/visitor-program', '/doctors',
 ];
 
 export const publicRoutes = [

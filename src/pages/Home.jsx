@@ -11,8 +11,8 @@ import { googleReviewsUrl } from '../data/contactChannels';
 import realCasesContent from '../Translations/realCasesContent';
 import { realCaseIds } from '../data/realCaseAssets';
 import RealCasePreviewMedia from '../components/RealCasePreviewMedia';
-import heroBackgroundMobile from '../pics/doctor-nurse-mid-surgery-no-patient-mouth-visible.jpg';
-import heroBackgroundLandscape from '../pics/doctor-analyzing-implant.jpg';
+import heroBackgroundMobile from '../pics/phong-kham.jpg';
+import heroBackgroundLandscape from '../pics/Phong-cho-waiting-room-Emis.jpg';
 import confidencePortrait from '../pics/csuong-home.jpeg';
 import implantIntroImage from '../pics/all-on-4-implant.jpg';
 import allon6Image from '../pics/allon6.jpeg';
@@ -21,9 +21,9 @@ import onlineConsultation from '../pics/consulting-team.jpg';
 import smileMirrorPhoto from '../pics/ctuyen-home.jpeg';
 import confidentSmile from '../pics/confident-smile-social.jpeg';
 import elderSocializing from '../pics/elder-person-socializing.jpeg';
-import pathwayConsult from '../pics/doctor-explaining-procedure-to-patient.jpg';
-import treatmentImage from '../pics/dr-at-work-with-nurse.jpg';
-import followupImage from '../pics/doctor-explaining-treatment-x-ray-angle-3.jpg';
+import pathwayConsult from '../pics/consulting-team.jpg';
+import treatmentImage from '../pics/implant-surgery-kit.jpg';
+import followupImage from '../pics/phong-kham.jpg';
 import longTermCare from '../pics/khach_cuoi_chup_hinh_voi_bs.jpg';
 import internationalSupport from '../pics/phong-kham.jpg';
 import ContactForm from '../components/ContactForm';
@@ -80,13 +80,13 @@ export default function Home() {
       <section className="relative mt-[72px] min-h-[min(760px,calc(100svh-72px))] w-full overflow-hidden">
         <img
           src={heroBackgroundMobile}
-          alt={imageAlt('Emis Dental surgical team during a procedure', language)}
+          alt={imageAlt('Dental treatment room with chair and wall lighting at Emis Dental', language)}
           fetchPriority="high"
           className="absolute inset-0 hidden h-full w-full object-cover object-center max-lg:portrait:block"
         />
         <img
           src={heroBackgroundLandscape}
-          alt={imageAlt('Emis Dental doctor analyzing a dental implant', language)}
+          alt={imageAlt('Waiting and reception area at Emis Dental', language)}
           fetchPriority="high"
           className="absolute inset-0 block h-full w-full object-cover object-center max-lg:portrait:hidden"
         />
@@ -165,7 +165,6 @@ export default function Home() {
             <div className="mt-6 flex flex-wrap gap-x-7 gap-y-2">
               <Link to="/solutions" className="inline-flex min-h-11 items-center border-b border-[#bb984d] text-sm font-semibold text-[#193543] hover:text-[#8f6b27]">{refresh.servicesLink}</Link>
               <Link to="/dr-long" className="inline-flex min-h-11 items-center border-b border-[#bb984d] text-sm font-semibold text-[#193543] hover:text-[#8f6b27]">{refresh.chineseCareLink}</Link>
-              <Link to="/dr-tu" className="inline-flex min-h-11 items-center border-b border-[#bb984d] text-sm font-semibold text-[#193543] hover:text-[#8f6b27]">{refresh.englishCareLink}</Link>
               <Link to="/doctors" className="inline-flex min-h-11 items-center border-b border-[#bb984d] text-sm font-semibold text-[#193543] hover:text-[#8f6b27]">{refresh.doctorsLink}</Link>
             </div>
           </div>

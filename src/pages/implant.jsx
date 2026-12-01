@@ -6,7 +6,7 @@ import { Helmet } from 'react-helmet';
 import { ArrowRight, CheckCircle } from 'lucide-react';
 import implantContent from '../Translations/implantContent';
 import xrayImg from '../pics/anh_chup_xquang_implant.jpg';
-import patient1 from '../pics/patient1.jpg';
+import patient1 from '../pics/implant-surgery-kit.jpg';
 import patient2 from '../pics/patient2.jpg';
 import implantIllustration from '../pics/implant-illustration.jpg';
 import straumannImg from '../pics/straumann-implant.jpg';
@@ -401,7 +401,7 @@ const ImplantGuide = () => {
             <div className="rounded-2xl overflow-hidden shadow-sm h-[360px]">
               <img
                 src={patient1}
-                alt={imageAlt('Implant patient case', language)}
+                alt="Dental implant instruments prepared for treatment"
                 className="w-full h-full object-cover object-center"
               />
             </div>

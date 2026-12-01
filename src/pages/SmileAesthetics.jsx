@@ -3,13 +3,13 @@ import { Helmet } from 'react-helmet';
 import { useSelector } from 'react-redux';
 import sharedUiLabels from '../Translations/sharedUiLabels';
 import smileAestheticsContent from '../Translations/smileAestheticsContent';
-import heroImage from '../pics/doctor-smiling-with-patient.jpg';
+import heroImage from '../pics/confident-smile-social.jpeg';
 import sectionThreeImage from '../pics/confident-smile-social.jpeg';
 import orthoImage from '../pics/three-women-smiling-fitness-outdoors.jpeg';
 import whiteningCase from '../pics/elder-couple-smiling-outdoors-healthy-walking.jpeg';
 import veneerCase from '../pics/confident-smile-social.jpeg';
-import orthoCase from '../pics/doctor-smiling-with-patient.jpg';
-import optionCardImage1 from '../pics/doctor-smiling-with-patient.jpg';
+import orthoCase from '../pics/three-women-smiling-fitness-outdoors.jpeg';
+import optionCardImage1 from '../pics/confident-smile-social.jpeg';
 import optionCardImage2 from '../pics/elder-person-socializing.jpeg';
 import optionCardImage3 from '../pics/three-women-smiling-fitness-outdoors.jpeg';
 import optionCardImage4 from '../pics/confident-smile-social.jpeg';
@@ -94,7 +94,7 @@ export default function SmileAesthetics() {
             <div className="aspect-square overflow-hidden rounded-2xl border border-[#dbe4ec] bg-white shadow-sm lg:aspect-auto lg:h-[28rem]">
               <img
                 src={heroImage}
-                alt={content.hero?.imageAlt || 'Smile aesthetics consultation'}
+                alt="Woman smiling"
                 className="h-full w-full object-cover object-center lg:scale-[1.02]"
               />
             </div>

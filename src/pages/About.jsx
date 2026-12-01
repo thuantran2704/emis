@@ -6,8 +6,8 @@ import DoctorShowcase from '../components/DoctorShowcase';
 import equipmentContent from '../Translations/equipmentContent';
 import ServicesSlider from '../components/ServicesSlider';
 import Text from '../components/Text';
-import consultationImage from '../pics/doctor-explaining-procedure-to-patient.jpg';
-import planningImage from '../pics/doctor-explaining-treatment-x-ray-angle-3.jpg';
+import consultationImage from '../pics/consulting-team.jpg';
+import planningImage from '../pics/x-ray-cbct-panoramic-machine.jpg';
 import technologyImage from '../pics/measuring-result-cbct-x-ray-patient-smiling.jpg';
 import internationalImage from '../pics/Phong-cho-waiting-room-Emis.jpg';
 import safetyImage from '../pics/sterile-room-phong-khu-trung.jpg';
@@ -97,7 +97,7 @@ const About = () => {
           <div className="rounded-2xl overflow-hidden shadow-sm aspect-[3/2]">
             <img
               src={consultationImage}
-              alt={imageAlt('Clinician and nurse caring for a patient at Emis Dental', language)}
+              alt={imageAlt('Emis Dental patient support team at the clinic reception', language)}
               loading="lazy"
               decoding="async"
               className="w-full h-full object-cover object-[center_58%] md:object-center"
@@ -128,7 +128,7 @@ const About = () => {
           <div className="rounded-2xl overflow-hidden shadow-sm aspect-[3/2]">
             <img
               src={planningImage}
-              alt={imageAlt('Emis Dental dentist discussing treatment with a patient', language)}
+              alt="Dental imaging equipment at Emis Dental"
               loading="lazy"
               decoding="async"
               className="w-full h-full object-cover object-center"

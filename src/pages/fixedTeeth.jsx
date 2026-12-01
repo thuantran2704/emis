@@ -7,7 +7,7 @@ import { ArrowRight, CheckCircle } from 'lucide-react';
 import { fixedTeethContent } from '../Translations/fixedTeethContent';
 import heroImage from '../pics/elder-person-teeth-uncomfortable.jpeg';
 import allOnImage from '../pics/allon6.jpeg';
-import overseasImage from '../pics/doctor-explaining-treatment-x-ray-dif-angle.jpg';
+import overseasImage from '../pics/x-ray-cbct-panoramic-machine.jpg';
 import familiarImage from '../pics/denture.jpeg';
 import { sectionLabelClass, titleClass, sectionTitleClass } from '../styles/ui';
 import ContactCtas from '../components/ContactCtas';
@@ -204,7 +204,7 @@ const FixedTeeth = () => {
             <div className="rounded-2xl overflow-hidden border border-[#dfe7ef] shadow-sm bg-white">
               <img
                 src={overseasImage}
-                alt={imageAlt('Doctor reviewing a dental X-ray with a patient while explaining treatment', language)}
+                alt="Dental imaging equipment at Emis Dental"
                 className="w-full h-full min-h-[320px] lg:min-h-[480px] object-cover object-center"
                 loading="lazy"
               />

@@ -4,7 +4,6 @@ import { useSelector } from 'react-redux';
 import internationalPatientsContent from '../Translations/internationalPatientsContent';
 import consultingTeam from '../pics/consulting-team.jpg';
 import xrayConsultation from '../pics/chat-pic-timeline-discussion-pre-trip.jpeg';
-import foreignPatientWithDoctor from '../pics/foreign-patient-1-with-dr-tu-smiling.jpg';
 import foreignPatientSmile from '../pics/foreign-patient-2.jpg';
 import ProcessSteps from '../components/ProcessSteps';
 import CtaButton from '../components/CtaButton';
@@ -174,7 +173,7 @@ export default function InternationalPatients() {
         </p>
         <div className="mb-8 grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-6">
           {content.patientStories.slice(0, 2).map((story, i) => {
-            const storyImages = [foreignPatientWithDoctor, foreignPatientSmile];
+            const storyImages = [consultingTeam, foreignPatientSmile];
             return (
             <div key={i} className="mx-auto w-full max-w-4xl overflow-hidden rounded-lg bg-white shadow-md lg:max-w-none">
               <div className="hidden overflow-hidden bg-[#f7fafc] md:landscape:block md:landscape:h-[456px] lg:block lg:h-[456px]">

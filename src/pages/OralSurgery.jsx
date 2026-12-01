@@ -7,7 +7,7 @@ import { Helmet } from 'react-helmet';
 import { CheckCircle, ArrowRight } from 'lucide-react';
 import ProcessSteps from '../components/ProcessSteps';
 import { oralSurgeryContent } from '../Translations/oralSurgeryContent';
-import oralSurgeryHeroImg from '../pics/dr-at-work-surgery.jpg';
+import oralSurgeryHeroImg from '../pics/implant-surgery-kit.jpg';
 import wisdomTeethImg from '../pics/wisdom-teeth.jpg';
 import evaluationProcessImg from '../pics/sterile-room-phong-khu-trung.jpg';
 
@@ -40,7 +40,7 @@ const OralSurgery = () => {
               <div className="overflow-hidden rounded-2xl shadow-lg aspect-[16/9] lg:aspect-auto">
                 <img
                   src={oralSurgeryHeroImg}
-                  alt={imageAlt('Dentist performing oral surgery procedure in treatment room', language)}
+                  alt="Dental surgery instruments prepared for treatment"
                   className="w-full h-full lg:h-[460px] object-cover object-center"
                 />
               </div>
