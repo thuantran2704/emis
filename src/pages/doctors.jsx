@@ -140,10 +140,10 @@ const Doctors = () => {
       </section>
 
       {/* DOCTOR SECTION */}
-      <section id="team" className="scroll-mt-20 py-32 bg-[#f7f2e7]">
+      <section id="team" className="scroll-mt-20 bg-[#f7f2e7] py-20 md:py-28">
         <div className="max-w-6xl mx-auto px-6 sm:px-8">
 
-          <div className="max-w-2xl mx-auto text-center mb-24">
+          <div className="max-w-2xl mx-auto text-center mb-10 md:mb-14">
             <p
               className="uppercase tracking-[0.3em] text-[#C5AF73] mb-5 text-xs font-semibold"
             >
@@ -161,23 +161,26 @@ const Doctors = () => {
             </p>
           </div>
 
-          <div className="grid gap-6 lg:grid-cols-2">
+          <div className={DOCTORS.length === 1 ? 'mx-auto max-w-5xl' : 'grid gap-6 lg:grid-cols-2'}>
             {DOCTORS.map((doctor) => {
               const t = getDoctorTranslation(doctor, language);
               return (
               <article
                 key={doctor.id}
-                className="grid h-full gap-5 overflow-hidden rounded-3xl border border-[#e2e6e6] bg-white p-5 shadow-sm sm:grid-cols-[minmax(0,205px)_minmax(0,1fr)] sm:items-center sm:p-6"
+                className={DOCTORS.length === 1
+                  ? 'grid overflow-hidden rounded-[2rem] border border-[#e4d5b7] bg-white p-4 shadow-[0_22px_55px_-40px_rgba(25,53,67,0.45)] sm:p-6 lg:grid-cols-[minmax(0,19rem)_minmax(0,1fr)] lg:items-center lg:gap-12 lg:p-8'
+                  : 'grid h-full gap-5 overflow-hidden rounded-3xl border border-[#e2e6e6] bg-white p-5 shadow-sm sm:grid-cols-[minmax(0,205px)_minmax(0,1fr)] sm:items-center sm:p-6'}
               >
-                <div className="doctor-portrait-frame aspect-[3/4] overflow-hidden rounded-2xl">
+                <div className="doctor-portrait-frame mx-auto aspect-[4/3] w-full max-w-[15rem] overflow-hidden rounded-[1.5rem] sm:aspect-[4/5] sm:max-w-[19rem] lg:aspect-[3/4]">
                   <img src={doctor.portrait} alt={t.name} loading="lazy" decoding="async" className="h-full w-full object-cover object-top" />
                 </div>
-                <div className="min-w-0">
-                  <h3 className="text-2xl font-semibold leading-snug text-[#2a3439]">{t.name}</h3>
-                  {t.role && <p className="mt-2 text-sm font-semibold text-[#806019]">{t.role}</p>}
-                  {t.focus && <p className="mt-3 text-sm leading-relaxed text-[#46576a]">{t.focus}</p>}
-                  <p className="mt-4 text-sm leading-relaxed text-[#52687b]">{t.languages}</p>
-                  <Link to={doctor.slug} className="mt-5 inline-flex min-h-11 items-center rounded-full border border-[#a48034] px-6 py-2.5 text-sm font-semibold text-[#493a1b] transition hover:bg-[#f7f2e7] focus-visible:outline-offset-4">
+                <div className="min-w-0 px-2 pb-3 pt-6 sm:px-4 lg:p-0">
+                  <h3 className="text-3xl font-semibold leading-tight text-[#193543] sm:text-4xl">{t.name}</h3>
+                  {t.role && <p className="mt-3 text-sm font-semibold text-[#806019] sm:text-base">{t.role}</p>}
+                  {t.summary && <p className="mt-6 max-w-[55ch] text-base leading-relaxed text-[#344b54] sm:text-lg">{t.summary}</p>}
+                  {t.focus && <p className="mt-5 border-l-2 border-[#d7bc7b] pl-4 text-sm leading-relaxed text-[#46576a] sm:text-base">{t.focus}</p>}
+                  <p className="mt-5 text-sm leading-relaxed text-[#52687b]">{t.languages}</p>
+                  <Link to={doctor.slug} className="mt-7 inline-flex min-h-11 items-center rounded-full bg-[#d7bc7b] px-7 py-2.5 text-sm font-semibold text-[#193543] transition hover:bg-[#ebd59f] focus-visible:outline-offset-4">
                     {t.cta}
                   </Link>
                 </div>
