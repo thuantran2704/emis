@@ -1,3 +1,4 @@
+import { SHOW_DR_TU } from '../config/featureFlags.js';
 import { translateLongForm } from './translateLongForm.js';
 import { homeV2Translations } from './homeV2Translations.js';
 
@@ -12,7 +13,7 @@ export const homeContent = {
     faqItems: [
       {
         question: "Can I verify the credentials and licenses of my treating dentist?",
-        answer: "Yes. You may ask to verify the treating dentist's professional license, qualifications, and clinical credentials before proceeding with treatment."
+        answer: (SHOW_DR_TU ? "Absolutely. Emis Dental believes in complete transparency. Our dentists are licensed practitioners with training from leading institutions in the United States and Vietnam's highest-ranked medical university. Patients may request verification of professional licenses, qualifications, and clinical credentials before proceeding with treatment." : "Yes. You may ask to verify the treating dentist's professional license, qualifications, and clinical credentials before proceeding with treatment.")
       },
       {
         question: "Will Emis Dental help organise my treatment trip to Vietnam?",
@@ -134,7 +135,7 @@ export const homeContent = {
         primaryCta: "Send Your X-ray",
         secondaryCta: "Talk With The Emis Dental Team",
         trustStatement:
-          "Treatment planning considers your oral health, goals, and long-term care needs.",
+          (SHOW_DR_TU ? "Led by an implant-focused team, including an Odonto-Maxillofacial Surgeon currently practicing at Ho Chi Minh City Odonto-Maxillofacial Hospital." : "Treatment planning considers your oral health, goals, and long-term care needs."),
       },
       implantIntro: {
         label: "Dental Implants",
@@ -361,7 +362,7 @@ export const homeContent = {
           {
             question: "Can I verify the credentials and licenses of my treating dentist?",
             answer:
-              "Yes. You may ask to verify the treating dentist's professional license, qualifications, and clinical credentials before proceeding with treatment.",
+              (SHOW_DR_TU ? "Absolutely. Emis Dental believes in complete transparency. Our dentists are licensed practitioners with training from leading institutions in the United States and Vietnam's highest-ranked medical university. Patients may request verification of professional licenses, qualifications, and clinical credentials before proceeding with treatment." : "Yes. You may ask to verify the treating dentist's professional license, qualifications, and clinical credentials before proceeding with treatment."),
           },
           {
             question: "Will Emis Dental help organise my treatment trip to Vietnam?",
@@ -403,7 +404,7 @@ export const homeContent = {
         ],
         primaryCta: "Send Your X-ray",
         secondaryCta: "Talk With The Emis Dental Team",
-        trustStatement: "Treatment planning considers your oral health, goals, and long-term care needs."
+        trustStatement: (SHOW_DR_TU ? "Led by an implant-focused team, including an Odonto-Maxillofacial Surgeon currently practicing at Ho Chi Minh City Odonto-Maxillofacial Hospital." : "Treatment planning considers your oral health, goals, and long-term care needs.")
       },
       confidence: {
         title: "Why Patients Feel More Confident With Emis Dental",
@@ -432,10 +433,10 @@ export const homeContent = {
         intro: "Successful treatment often involves much more than a single procedure. It is a process that combines diagnosis, planning, surgical care, restorative expertise, and long-term follow-up.",
         cards: [
           {
-            name: "Emis Dental Care Team",
-            role: "Dental care team",
-            focus: "Implants • Restorative care • Treatment planning",
-            summary: "Care begins with an assessment of each patient's needs and treatment options.",
+            name: SHOW_DR_TU ? "Dr. Tran Minh Tu" : "Emis Dental Care Team",
+            role: SHOW_DR_TU ? "Odonto-Maxillofacial Surgeon" : "Dental care team",
+            focus: SHOW_DR_TU ? "Implant Surgery • Oral Surgery • Full-Mouth Rehabilitation" : "Implants • Restorative care • Treatment planning",
+            summary: SHOW_DR_TU ? "Currently practicing at Ho Chi Minh City Odonto-Maxillofacial Hospital and Emis Dental." : "Care begins with an assessment of each patient's needs and treatment options.",
             languages: "Vietnamese • English"
           }
         ],
@@ -624,7 +625,7 @@ export const homeContent = {
     faqItems: [
       {
         question: "Tôi có thể xác minh bằng cấp và giấy phép hành nghề của bác sĩ điều trị không?",
-        answer: "Có. Bạn có thể yêu cầu xác minh giấy phép hành nghề, bằng cấp chuyên môn và năng lực lâm sàng của bác sĩ điều trị trước khi bắt đầu."
+        answer: (SHOW_DR_TU ? "Hoàn toàn có. Emis Dental đề cao sự minh bạch. Bác sĩ của chúng tôi có giấy phép hành nghề hợp lệ, được đào tạo từ các cơ sở uy tín tại Hoa Kỳ và trường đại học y khoa hàng đầu Việt Nam. Bệnh nhân có thể yêu cầu xác minh giấy phép hành nghề, bằng cấp chuyên môn và năng lực lâm sàng trước khi điều trị." : "Có. Bạn có thể yêu cầu xác minh giấy phép hành nghề, bằng cấp chuyên môn và năng lực lâm sàng của bác sĩ điều trị trước khi bắt đầu.")
       },
       {
         question: "Emis Dental có hỗ trợ sắp xếp chuyến đi điều trị tại Việt Nam không?",
@@ -746,7 +747,7 @@ export const homeContent = {
         primaryCta: "Gửi X-ray của bạn",
         secondaryCta: "Kết nối với đội ngũ Emis Dental",
         trustStatement:
-          "Kế hoạch điều trị cân nhắc sức khỏe răng miệng, nhu cầu và mục tiêu lâu dài của từng bệnh nhân.",
+          (SHOW_DR_TU ? "Đội ngũ chuyên sâu Implant, trong đó có bác sĩ phẫu thuật Răng Hàm Mặt hiện đang công tác tại Bệnh viện Răng Hàm Mặt TP.HCM." : "Kế hoạch điều trị cân nhắc sức khỏe răng miệng, nhu cầu và mục tiêu lâu dài của từng bệnh nhân."),
       },
       implantIntro: {
         label: "Cấy Ghép Implant",
@@ -973,7 +974,7 @@ export const homeContent = {
           {
             question: "Tôi có thể xác minh bằng cấp và giấy phép hành nghề của bác sĩ điều trị không?",
             answer:
-              "Có. Bạn có thể yêu cầu xác minh giấy phép hành nghề, bằng cấp chuyên môn và năng lực lâm sàng của bác sĩ điều trị trước khi bắt đầu.",
+              (SHOW_DR_TU ? "Hoàn toàn có. Emis Dental đề cao sự minh bạch. Bác sĩ của chúng tôi có giấy phép hành nghề hợp lệ, được đào tạo từ các cơ sở uy tín tại Hoa Kỳ và trường đại học y khoa hàng đầu Việt Nam. Bệnh nhân có thể yêu cầu xác minh giấy phép hành nghề, bằng cấp chuyên môn và năng lực lâm sàng trước khi điều trị." : "Có. Bạn có thể yêu cầu xác minh giấy phép hành nghề, bằng cấp chuyên môn và năng lực lâm sàng của bác sĩ điều trị trước khi bắt đầu."),
           },
           {
             question: "Emis Dental có hỗ trợ sắp xếp chuyến đi điều trị tại Việt Nam không?",
@@ -1015,7 +1016,7 @@ export const homeContent = {
         ],
         primaryCta: "Gửi X-ray của bạn",
         secondaryCta: "Kết nối với đội ngũ Emis Dental",
-        trustStatement: "Kế hoạch điều trị cân nhắc sức khỏe răng miệng, nhu cầu và mục tiêu lâu dài của từng bệnh nhân."
+        trustStatement: (SHOW_DR_TU ? "Đội ngũ chuyên sâu Implant của Emis Dental có bác sĩ phẫu thuật Răng Hàm Mặt hiện đang công tác tại Bệnh viện Răng Hàm Mặt TP.HCM." : "Kế hoạch điều trị cân nhắc sức khỏe răng miệng, nhu cầu và mục tiêu lâu dài của từng bệnh nhân.")
       },
       confidence: {
         title: "Vì Sao Nhiều Bệnh Nhân Chọn Emis Dental?",
@@ -1044,10 +1045,10 @@ export const homeContent = {
         intro: "Một ca Implant hay phục hồi toàn hàm thành công không chỉ là một thủ thuật đơn lẻ. Đó là cả một quá trình từ chẩn đoán, lập kế hoạch đến theo dõi lâu dài.",
         cards: [
           {
-            name: "Đội ngũ Emis Dental",
-            role: "Đội ngũ chăm sóc nha khoa",
-            focus: "Implant • Phục hồi răng • Lập kế hoạch điều trị",
-            summary: "Việc chăm sóc bắt đầu bằng đánh giá nhu cầu và các phương án điều trị của từng bệnh nhân.",
+            name: SHOW_DR_TU ? "BS. CKI Trần Minh Tú" : "Đội ngũ Emis Dental",
+            role: SHOW_DR_TU ? "Phẫu thuật viên Răng Hàm Mặt" : "Đội ngũ chăm sóc nha khoa",
+            focus: SHOW_DR_TU ? "Phẫu thuật Implant • Tiểu phẫu Răng Hàm Mặt • Phục hồi toàn hàm" : "Implant • Phục hồi răng • Lập kế hoạch điều trị",
+            summary: SHOW_DR_TU ? "Hiện đang công tác tại Bệnh viện Răng Hàm Mặt TP.HCM và Emis Dental." : "Việc chăm sóc bắt đầu bằng đánh giá nhu cầu và các phương án điều trị của từng bệnh nhân.",
             languages: "Tiếng Việt • Tiếng Anh"
           }
         ],
@@ -1645,7 +1646,7 @@ export const homeContent = {
     faqItems: [
       {
         question: "Puis-je vérifier les diplômes et autorisations d'exercice de mon dentiste traitant ?",
-        answer: "Oui. Vous pouvez demander à vérifier l’autorisation d’exercer, les qualifications et les compétences cliniques du dentiste traitant avant de commencer les soins."
+        answer: (SHOW_DR_TU ? "Absolument. Emis Dental privilégie la transparence. Nos dentistes sont des praticiens autorisés, formés dans des institutions de référence aux États-Unis et dans l'université de médecine la mieux classée du Vietnam. Les patients peuvent demander la vérification des licences, qualifications et compétences cliniques avant de commencer le traitement." : "Oui. Vous pouvez demander à vérifier l’autorisation d’exercer, les qualifications et les compétences cliniques du dentiste traitant avant de commencer les soins.")
       },
       {
         question: "Emis Dental peut-il m'aider à organiser mon voyage de traitement au Vietnam ?",

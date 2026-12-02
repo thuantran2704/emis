@@ -1,3 +1,4 @@
+import { SHOW_DR_TU } from '../config/featureFlags.js';
 const doctorsContent = {
   english: {
     metaTitle: 'Doctors | Emis Dental',
@@ -52,12 +53,12 @@ const doctorsContent = {
     ],
 
     doctorSection: {
-    eyebrow: 'LEAD DENTIST',
+    eyebrow: SHOW_DR_TU ? 'OUR DOCTORS' : 'LEAD DENTIST',
 
-    title: 'Meet the Dentist Leading Your Care',
+    title: SHOW_DR_TU ? 'The Doctors Behind Your Treatment' : 'Meet the Dentist Leading Your Care',
 
     subtitle:
-        'Get to know Dr. Long, his approach to care and the experience he brings to Emis Dental.',
+        (SHOW_DR_TU ? 'Explore the clinical profiles below to learn about each dentist’s background, areas of care and languages spoken.' : 'Get to know Dr. Long, his approach to care and the experience he brings to Emis Dental.'),
     },
 
     decisionSection: {
@@ -148,12 +149,12 @@ const doctorsContent = {
 
 
     doctorSection: {
-    eyebrow: 'BÁC SĨ PHỤ TRÁCH CHUYÊN MÔN',
+    eyebrow: SHOW_DR_TU ? 'ĐỘI NGŨ BÁC SĨ' : 'BÁC SĨ PHỤ TRÁCH CHUYÊN MÔN',
 
-    title: 'Gặp Gỡ Bác Sĩ Phụ Trách Chuyên Môn',
+    title: SHOW_DR_TU ? 'Đội Ngũ Bác Sĩ Đồng Hành Cùng Bạn' : 'Gặp Gỡ Bác Sĩ Phụ Trách Chuyên Môn',
 
     subtitle:
-        'Tìm hiểu về BS.CKI Đỗ Thái Long, phương pháp chăm sóc và kinh nghiệm chuyên môn của bác sĩ tại Emis Dental.',
+        (SHOW_DR_TU ? 'Tìm hiểu hồ sơ chuyên môn bên dưới để biết thêm về quá trình đào tạo, lĩnh vực điều trị và ngôn ngữ giao tiếp của từng bác sĩ.' : 'Tìm hiểu về BS.CKI Đỗ Thái Long, phương pháp chăm sóc và kinh nghiệm chuyên môn của bác sĩ tại Emis Dental.'),
     },
 
     decisionSection: {
@@ -242,12 +243,12 @@ const doctorsContent = {
       },
     ],
     doctorSection: {
-    eyebrow: 'DENTISTE RESPONSABLE',
+    eyebrow: SHOW_DR_TU ? 'ÉQUIPE MÉDICALE' : 'DENTISTE RESPONSABLE',
 
-    title: 'Rencontrez Le Dentiste Responsable De Vos Soins',
+    title: SHOW_DR_TU ? 'Les Médecins Qui Vous Accompagnent' : 'Rencontrez Le Dentiste Responsable De Vos Soins',
 
     subtitle:
-      'Découvrez le Dr Long, son approche des soins et son expérience chez Emis Dental.',
+      (SHOW_DR_TU ? 'Découvrez les profils cliniques ci-dessous pour connaître le parcours, les domaines de soins et les langues de chaque praticien.' : 'Découvrez le Dr Long, son approche des soins et son expérience chez Emis Dental.'),
     },
 
     decisionSection: {
@@ -328,12 +329,12 @@ const doctorsContent = {
       },
     ],
     doctorSection: {
-    eyebrow: '진료 책임 치과의사',
+    eyebrow: SHOW_DR_TU ? '의료진 소개' : '진료 책임 치과의사',
 
-    title: '진료 책임 치과의사를 만나보세요',
+    title: SHOW_DR_TU ? '당신의 치료를 함께하는 의료진' : '진료 책임 치과의사를 만나보세요',
 
     subtitle:
-      '도 타이 롱 치과의사의 진료 방식과 Emis Dental에서의 전문 경험을 알아보세요.',
+      (SHOW_DR_TU ? '아래 임상 프로필에서 각 치과의사의 교육 배경, 진료 분야와 사용 언어를 알아보세요.' : '도 타이 롱 치과의사의 진료 방식과 Emis Dental에서의 전문 경험을 알아보세요.'),
     },
 
     decisionSection: {
@@ -416,12 +417,12 @@ const doctorsContent = {
     /* SIMPLIFIED CHINESE */
 
     doctorSection: {
-    eyebrow: '专业医疗负责人',
+    eyebrow: SHOW_DR_TU ? '医生团队' : '专业医疗负责人',
 
-    title: '认识负责您诊疗的牙医',
+    title: SHOW_DR_TU ? '陪伴您治疗旅程的医生团队' : '认识负责您诊疗的牙医',
 
     subtitle:
-      '了解杜泰龙医生的诊疗理念及其在 Emis Dental 的专业经验。',
+      (SHOW_DR_TU ? '查看下方临床资料，了解每位医生的教育背景、诊疗领域和沟通语言。' : '了解杜泰龙医生的诊疗理念及其在 Emis Dental 的专业经验。'),
     },
 
     decisionSection: {
@@ -505,12 +506,12 @@ const doctorsContent = {
     /* TRADITIONAL CHINESE */
 
     doctorSection: {
-    eyebrow: '專業醫療負責人',
+    eyebrow: SHOW_DR_TU ? '醫師團隊' : '專業醫療負責人',
 
-    title: '認識負責您診療的牙醫',
+    title: SHOW_DR_TU ? '陪伴您治療旅程的醫師團隊' : '認識負責您診療的牙醫',
 
     subtitle:
-      '了解杜泰龍醫師的診療理念及其在 Emis Dental 的專業經驗。',
+      (SHOW_DR_TU ? '查看下方臨床資料，了解每位醫師的教育背景、診療領域和溝通語言。' : '了解杜泰龍醫師的診療理念及其在 Emis Dental 的專業經驗。'),
     },
 
     decisionSection: {

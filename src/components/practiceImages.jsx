@@ -1,6 +1,8 @@
 import React from "react";
 import aboutContent from "../Translations/aboutContent";
-import patient1 from "../pics/consulting-team.jpg";
+import patientWithTu from "../pics/patient1.jpg";
+import receptionTeam from "../pics/consulting-team.jpg";
+import { SHOW_DR_TU } from '../config/featureFlags.js';
 import patient2 from "../pics/patient2.jpg";
 import seal from "../pics/sealer.jpg";
 import phongkham from "../pics/phong-kham.jpg";
@@ -59,8 +61,8 @@ const About = () => {
 
       <div className="my-12">
         <img
-          src={patient1}
-          alt="Emis Dental patient support team at the clinic reception"
+          src={SHOW_DR_TU ? patientWithTu : receptionTeam}
+          alt={SHOW_DR_TU ? 'Dentist consulting a patient during a dental visit' : 'Emis Dental patient support team at the clinic reception'}
           className="rounded-2xl shadow-lg mx-auto max-w-full h-auto transition-transform duration-300 hover:scale-[1.02]"
         />
         <h2 className="text-xl md:text-2xl font-semibold text-center mt-4 text-gray-600">

@@ -1,12 +1,6 @@
 {
   "redirects": [
-    { "source": "/services", "destination": "https://emisdental.com/solutions", "permanent": true },
-    { "source": "/dr-tu", "destination": "/doctors", "permanent": false },
-    { "source": "/vi/dr-tu", "destination": "/vi/doctors", "permanent": false },
-    { "source": "/fr/dr-tu", "destination": "/fr/doctors", "permanent": false },
-    { "source": "/ko/dr-tu", "destination": "/ko/doctors", "permanent": false },
-    { "source": "/zh-hans/dr-tu", "destination": "/zh-hans/doctors", "permanent": false },
-    { "source": "/zh-hant/dr-tu", "destination": "/zh-hant/doctors", "permanent": false }
+    { "source": "/services", "destination": "https://emisdental.com/solutions", "permanent": true }
   ],
   "rewrites": [
     { "source": "/:path*", "destination": "/:path*/index.html" }

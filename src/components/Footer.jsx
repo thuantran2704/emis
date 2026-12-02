@@ -5,6 +5,7 @@ import footerContent from '../Translations/footerContent';
 import navbarContent from '../Translations/navbarContent';
 import { googleReviewsUrl, primaryContactItems, publicEmailHref, socialContactItems } from '../data/contactChannels';
 import { availableLocalesForRoute } from '../seo/locales.js';
+import { SHOW_DR_TU } from '../config/featureFlags.js';
 
 // NOTE: The following footer links have no dedicated route yet and are mapped
 // to the closest existing page (update once real pages/routes exist):
@@ -30,6 +31,7 @@ function buildFooterColumns(nav, f) {
       links: [
         { label: nav.about, to: '/about' },
         { label: nav.chineseDentalService, to: '/dr-long' },
+        ...(SHOW_DR_TU ? [{ label: nav.drTu, to: '/dr-tu' }] : []),
         { label: nav.doctors, to: '/doctors' },
         { label: nav.internationalPatients, to: '/international-patients' },
         { label: fn.visitorProgram, to: '/visitor-program' },

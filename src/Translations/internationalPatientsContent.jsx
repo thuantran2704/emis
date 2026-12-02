@@ -1,3 +1,4 @@
+import { SHOW_DR_TU } from '../config/featureFlags.js';
 const internationalPatientsContent = {
   english: {
     metaTitle: 'International Patient Dental Treatment in Vietnam | Emis Dental',
@@ -100,7 +101,7 @@ const internationalPatientsContent = {
         location: 'Overseas Vietnamese',
         treatment: 'Full Rehabilitation',
         description: 'Restored smile and confidence with comprehensive care',
-        imageAlt: 'Emis Dental reception team',
+        imageAlt: (SHOW_DR_TU ? 'Patient care experience' : 'Emis Dental reception team'),
       },
       {
         name: 'Patient Story 2',
@@ -226,7 +227,7 @@ const internationalPatientsContent = {
         location: 'Việt Kiều',
         treatment: 'Phục Hồi Toàn Hàm',
         description: 'Khôi phục nụ cười và tự tin thông qua chăm sóc toàn diện',
-        imageAlt: 'Đội ngũ lễ tân Emis Dental',
+        imageAlt: (SHOW_DR_TU ? 'Trải nghiệm chăm sóc bệnh nhân' : 'Đội ngũ lễ tân Emis Dental'),
       },
       {
         name: 'Câu Chuyện Bệnh Nhân 2',
@@ -353,7 +354,7 @@ const internationalPatientsContent = {
         location: 'Vietnamien de l\'Étranger',
         treatment: 'Réhabilitation Complète',
         description: 'Sourire et confiance restaurés grâce à des soins complets',
-        imageAlt: 'Équipe d’accueil d’Emis Dental',
+        imageAlt: (SHOW_DR_TU ? 'Expérience de soins du patient' : 'Équipe d’accueil d’Emis Dental'),
       },
       {
         name: 'Récit de Patient 2',
@@ -480,7 +481,7 @@ const internationalPatientsContent = {
         location: '海外越南人',
         treatment: '完全修复',
         description: '通过综合护理恢复笑容和自信',
-        imageAlt: 'Emis Dental 接待团队',
+        imageAlt: (SHOW_DR_TU ? '患者护理经验' : 'Emis Dental 接待团队'),
       },
       {
         name: '患者故事2',
@@ -607,7 +608,7 @@ const internationalPatientsContent = {
         location: '海外越南人',
         treatment: '完全修復',
         description: '通過綜合護理恢復笑容和自信',
-        imageAlt: 'Emis Dental 接待團隊',
+        imageAlt: (SHOW_DR_TU ? '患者護理經驗' : 'Emis Dental 接待團隊'),
       },
       {
         name: '患者故事2',
@@ -734,7 +735,7 @@ const internationalPatientsContent = {
         location: '해외 베트남인',
         treatment: '전체 재활',
         description: '종합 치료를 통해 미소와 자신감 회복',
-        imageAlt: 'Emis Dental 접수팀',
+        imageAlt: (SHOW_DR_TU ? '환자 치료 경험' : 'Emis Dental 접수팀'),
       },
       {
         name: '환자 이야기 2',

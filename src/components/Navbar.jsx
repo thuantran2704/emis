@@ -4,6 +4,7 @@ import logo from '../pics/logo.jpg';
 import navbarContent from '../Translations/navbarContent';
 import { useSelector } from 'react-redux';
 import LanguageToggle from './LanguageToggle';
+import { SHOW_DR_TU } from '../config/featureFlags.js';
 
 export default function Navbar() {
   const language = useSelector((state) => state.language.language);
@@ -320,6 +321,12 @@ export default function Navbar() {
             <Link to="/dr-long" className={mobileLinkClass('/dr-long')} onClick={closeAllMenus}>
               {content.chineseDentalService}
             </Link>
+
+            {SHOW_DR_TU && (
+              <Link to="/dr-tu" className={mobileLinkClass('/dr-tu')} onClick={closeAllMenus}>
+                {content.drTu}
+              </Link>
+            )}
 
             <Link to="/doctors" className={mobileLinkClass('/doctors')} onClick={closeAllMenus}>
               {content.doctors}

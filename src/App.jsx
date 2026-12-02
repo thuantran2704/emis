@@ -17,6 +17,8 @@ import CrownLanding from './pages/crown.jsx';
 import DentalVisitorProgram from './pages/flightassist.jsx';
 import Implant from './pages/implant.jsx';
 import Doctors from './pages/doctors.jsx';
+import DrTuPage from './pages/drTuPage.jsx';
+import { SHOW_DR_TU } from './config/featureFlags.js';
 import DrLongPage from './pages/drLongPage.jsx';
 import InternationalPatients from './pages/InternationalPatients.jsx';
 import OralSurgery from './pages/OralSurgery.jsx';
@@ -112,6 +114,7 @@ function AppShell({ localePrefix = '' }) {
           <Route path="/veneer" element={<VeneerLanding />} />
           <Route path="/implant" element={<Implant />}/>
           <Route path="/crown" element={<CrownLanding/>}/>
+            {SHOW_DR_TU && <Route path="/dr-tu" element={<DrTuPage />} />}
           <Route path="/dr-long" element={<DrLongPage />} />
           <Route path="/visitor-program" element={<DentalVisitorProgram />} />
           <Route path="/doctors" element={<Doctors />} />

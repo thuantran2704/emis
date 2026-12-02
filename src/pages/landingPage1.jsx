@@ -4,7 +4,10 @@ import { Link } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 import { Helmet } from 'react-helmet';
 
-import consultationImage from '../pics/consulting-team.jpg';
+import consultationImageWithTu from '../pics/doctor-explaining-procedure-to-patient.jpg';
+import consultationImageWithoutTu from '../pics/consulting-team.jpg';
+import { SHOW_DR_TU } from '../config/featureFlags.js';
+
 import zhannaBefore from '../pics/real-cases/zhanna-before.jpg';
 import zhannaAfter from '../pics/real-cases/zhanna-after.jpg';
 import realCasesContent from '../Translations/realCasesContent';
@@ -29,6 +32,8 @@ import form8Vie from '../pics/WEB/forms/vie/08-dang-rang-nanh.png';
 import ProcessSteps from '../components/ProcessSteps';
 import PicSlider from '../components/PicSlider';
 import { veneerContent } from '../Translations/veneerContent';
+
+const consultationImage = SHOW_DR_TU ? consultationImageWithTu : consultationImageWithoutTu;
 
 export default function VeneerLanding() {
   const language = useSelector((state) => state.language.language);
@@ -118,7 +123,7 @@ export default function VeneerLanding() {
             </div>
           </div>
           <div className="rounded-2xl overflow-hidden shadow-sm border border-[#dbe4ec] bg-white">
-            <img src={consultationImage} alt={imageAlt('Emis Dental patient support team at the clinic reception', language)} className="w-full h-full object-cover" />
+            <img src={consultationImage} alt={imageAlt(SHOW_DR_TU ? 'Doctor consulting patient about veneer plan' : 'Emis Dental patient support team at the clinic reception', language)} className="w-full h-full object-cover" />
           </div>
         </div>
       </section>

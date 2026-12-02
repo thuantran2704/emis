@@ -1,4 +1,5 @@
 import realCasesContent from '../Translations/realCasesContent.js';
+import { SHOW_DR_TU } from '../config/featureFlags.js';
 
 export const locales = [
   { language: 'english', code: 'en', prefix: '' },
@@ -15,7 +16,7 @@ const contentRoutes = [
   '/solutions', '/full-mouth', '/faq', '/privacy', '/media-consent',
   '/medical-disclaimer', '/warranty', '/fixed-teeth', '/oral-surgery',
   '/restorative-dentistry', '/equipment', '/veneer', '/implant', '/crown',
-  '/dr-long', '/visitor-program', '/doctors',
+  ...(SHOW_DR_TU ? ['/dr-tu'] : []), '/dr-long', '/visitor-program', '/doctors',
 ];
 
 export const publicRoutes = [

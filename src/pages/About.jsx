@@ -6,8 +6,12 @@ import DoctorShowcase from '../components/DoctorShowcase';
 import equipmentContent from '../Translations/equipmentContent';
 import ServicesSlider from '../components/ServicesSlider';
 import Text from '../components/Text';
-import consultationImage from '../pics/consulting-team.jpg';
-import planningImage from '../pics/x-ray-cbct-panoramic-machine.jpg';
+import consultationWithTu from '../pics/doctor-explaining-procedure-to-patient.jpg';
+import planningWithTu from '../pics/doctor-explaining-treatment-x-ray-angle-3.jpg';
+import consultationWithoutTu from '../pics/consulting-team.jpg';
+import planningWithoutTu from '../pics/x-ray-cbct-panoramic-machine.jpg';
+import { SHOW_DR_TU } from '../config/featureFlags.js';
+
 import technologyImage from '../pics/measuring-result-cbct-x-ray-patient-smiling.jpg';
 import internationalImage from '../pics/Phong-cho-waiting-room-Emis.jpg';
 import safetyImage from '../pics/sterile-room-phong-khu-trung.jpg';
@@ -19,6 +23,9 @@ import hyundaiImg from '../pics/hyundai.jpg';
 import { useSelector } from 'react-redux';
 import { Helmet } from 'react-helmet';
 import sharedUiLabels from '../Translations/sharedUiLabels';
+
+const consultationImage = SHOW_DR_TU ? consultationWithTu : consultationWithoutTu;
+const planningImage = SHOW_DR_TU ? planningWithTu : planningWithoutTu;
 
 const About = () => {
   const language = useSelector((state) => state.language.language);
@@ -97,7 +104,7 @@ const About = () => {
           <div className="rounded-2xl overflow-hidden shadow-sm aspect-[3/2]">
             <img
               src={consultationImage}
-              alt={imageAlt('Emis Dental patient support team at the clinic reception', language)}
+              alt={imageAlt(SHOW_DR_TU ? 'Clinician and nurse caring for a patient at Emis Dental' : 'Emis Dental patient support team at the clinic reception', language)}
               loading="lazy"
               decoding="async"
               className="w-full h-full object-cover object-[center_58%] md:object-center"
@@ -128,7 +135,7 @@ const About = () => {
           <div className="rounded-2xl overflow-hidden shadow-sm aspect-[3/2]">
             <img
               src={planningImage}
-              alt="Dental imaging equipment at Emis Dental"
+              alt={SHOW_DR_TU ? imageAlt('Emis Dental dentist discussing treatment with a patient', language) : 'Dental imaging equipment at Emis Dental'}
               loading="lazy"
               decoding="async"
               className="w-full h-full object-cover object-center"
